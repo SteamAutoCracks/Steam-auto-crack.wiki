@@ -1,9 +1,9 @@
 Welcome to the Steam Auto crack wiki!  
 
-**Steam Auto Crack**
+# Introduction   
 Steam Auto Crack is a tool to automatically crack Steam games.
 
-# Features
+# Features  
 - Fully automatic crack Steam DRM Only Game.
 - Automatic Unpack SteamStub packed exe and backup.
 - Automatic Apply Goldberg Steam Emulator.
@@ -12,6 +12,6 @@ Steam Auto Crack is a tool to automatically crack Steam games.
 - Automatic Restore Crack.
 - Built in Steam APP ID Finder.
 
-# Manuals
+# Manuals  
 - Quick start can be found on [here](https://github.com/oureveryday/Steam-auto-crack/wiki/Quick-Start).
 - Detailed manual can be found on [here](https://github.com/oureveryday/Steam-auto-crack/wiki/User-Manual)
