@@ -55,13 +55,12 @@
 # Restore Crack
 ## Game Path
 * Set the cracked game file (cracked with Steam auto crack) path.
-## Restore
-* Start the restore process.
 
 ***
 
 # Generate Crack Only Files
 * Crack only files will be generated in the `Crack` folder.
+* Enable `Generate Auto Unpacker` will generate `Apply_Crack.exe` in the crack only file to unpack SteamStub.
 ## Game Path
 * Set the cracked game file (cracked with Steam auto crack) path.
 ## Output Path
@@ -70,8 +69,6 @@
 * Create Crack_Readme.txt which include infos to apply the crack only file.
 ## Pack Crack Files with .zip archive
 * Pack Crack Files with Crack.zip archive.
-## Generate
-* Start the generate process.
 
 ***
 
@@ -79,8 +76,6 @@
 * Files will be unpacked using steamless, original `.exe` will be renamed to `.exe.bak`,the unpacked `.unpacked.exe` will be renamed to `.exe`.
 ## .exe File Path 
 * The SteamStub packed .exe path.
-## Unpack
-* Start the unpack process.
 
 ***
 
@@ -96,9 +91,8 @@
 ## steam_api(64).dll Path
 * Choose the Steam API dll to replace.
 ## Change Default Save Path
+* Default save path: `C:\Users\<Your windows user name>\AppData\Roaming\Goldberg SteamEmu Saves\<appid>\settings`
 * Create a `local_save.txt` beside steam_api(64).dll to change default Goldberg emulator game save path.
-## Apply
-* Start the Apply process.
 
 ***
 
@@ -108,8 +102,6 @@
 * Set the path including `steam_api(64).dll` file.
 ## Change Default Save Path
 * Same From `Auto Apply Goldberg Steam Emulator`
-## Apply
-* Start the Apply process.
 
 ***
 
@@ -133,11 +125,39 @@
 * Set the language the emulator will report to the game.
 * Default language settings will generated from your system language.
 ### Listen Port
-
+* Set the UDP/TCP port the emulator listens on (You should probably not change this because everyone needs to use the same port or you won't find yourselves on the network).
+### Account Name
+* Set your name in game.
+### Steam ID
+* Set your emulator steam id
+* If your saves for a game are locked to a specific steam id you need to change this value.
+### Offline mode
+* Enable Steam emulator Offline mode.
+* Some games that connect to online servers might only work if the Steam emulator behaves like steam is in offline mode.
+### Disable Networking
+* Disable all the networking functionality of the Steam emulator.
+### Disable Overlay
+* Disable the Steam emulator overlay. 
+* This is for games that depend on the steam overlay to let people join multiplayer games.
+* Use SHIFT-TAB to open the overlay.
+### Custom Broadcast IP
+* Set custom ips (or domains) which the emulator will send broadcast packets to.
+### Open Example
+* Open Goldberg Emulator Example Folder.
+### Open Setting Folder
+* Open Goldberg Emulator `steam_settings` folder.
 ## Generate Steam Interfaces
-* Same from as options in `Goldberg Steam Emulator Configuration`.
+* If your game has an original steam_api(64).dll older than may 2016 (Properties->Digital Signatures->Timestamp) you might have to do this.
+### steam_api(64).dll.bak Path
+* Set the backuped steam_api(64).dll.bak path.
+## Save
+* Save the info in the `Setting` area.
+### 
 
 ***
 
 # Update/Download Goldberg Steam Emulator
-* 
+## Check Latest Version
+* Check Latest Goldberg Steam emulator Version.
+## Use Experimental Build
+* Use Goldberg Steam emulator experimental build.
