@@ -14,4 +14,5 @@ Steam Auto Crack is a tool to automatically crack Steam games.
 
 # Manuals  
 - Quick start can be found on [here](https://github.com/oureveryday/Steam-auto-crack/wiki/Quick-Start).
-- Detailed manual can be found on [here](https://github.com/oureveryday/Steam-auto-crack/wiki/User-Manual)
+- Detailed manual can be found on [here](https://github.com/oureveryday/Steam-auto-crack/wiki/User-Manual).
+- FAQs can be found on [here](https://github.com/oureveryday/Steam-auto-crack/wiki/FAQ).
