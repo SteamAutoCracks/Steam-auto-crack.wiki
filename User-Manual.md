@@ -111,6 +111,7 @@
 * App ID can be found using built-in `App ID Finder` or [SteamDB](https://steamdb.info/).
 ## Generate Game Info
 * Generate game info including DLCs,achievemets info for Goldberg Steam emulator.
+* `Delete Previous steam_settings Folder` is for delete old Goldberg Steam emulator config.
 ### Generate Online
 * If unchecked will only generate `steam_appid.txt` including game App ID Infos.
 ### Use Steam API Key
@@ -161,3 +162,12 @@
 * Check Latest Goldberg Steam emulator Version.
 ## Use Experimental Build
 * Use Goldberg Steam emulator experimental build.
+
+
+***
+
+# AppID Finder
+* The first start after delete TEMP file can take a longer time.
+## Fuzzy Search
+* The lower `Delta` will give more results, but search accuration will be lower. (Default is 0.5 for best results)
+* If fuzzy search is disabled, will use exact search.
