@@ -12,8 +12,11 @@
 > * Q4: If this tool works for online game?
 > * A4: This tool works with only few online games. Most of them it won't work.
 
+> * Q5: The tool has been detected as a virus.
+> * A5: This tool isn't a virus. All source code of this tool is opened, you can view it freely. Latest 3.0 version should fixed this problem ([VirusTotal](https://www.virustotal.com/gui/file/366c1861aa7631194e026a0a6f2a0d1d002a440debb5e0cf4ba7f98b3dd5bbb0)).
 
 # TroubleShoot
+
 > * Q1: I got error when cracking!
 > * A1: Please report the error in [issues](https://github.com/oureveryday/Steam-auto-crack/issues).
 
