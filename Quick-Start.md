@@ -2,7 +2,7 @@
 You can download from Github [releases](https://github.com/oureveryday/Steam-auto-crack/releases) or clone the [Code](https://github.com/oureveryday/Steam-auto-crack/archive/refs/heads/master.zip) and run `bin\Release\SteamAutoCrack.zip`.
 
 # Crack
-1. Run Steam Auto Crack. (If it won't run see [Troubleshoot](https://github.com/oureveryday/Steam-auto-crack/wiki/Troubleshoot))
+1. Run Steam Auto Crack. (If it won't run see [Troubleshoot:Q2](https://github.com/oureveryday/Steam-auto-crack/wiki/FAQ#troubleshoot))
 2. Keep Option 1-4 Checked. (Checked by Default)
 3. Choose `Path` with `...`, or Drag & Drop to the textbox.
 4. Click `Start Crack` then Find Steam App ID Using `App ID Finder`.
