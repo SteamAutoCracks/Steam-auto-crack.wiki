@@ -18,4 +18,4 @@
 > * A1: Please report the error in [issues](https://github.com/oureveryday/Steam-auto-crack/issues).
 
 > * Q2: Program won't start.
-> * A2: Please Try Download [.NET 6.0 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/6.0/runtime) and Install it. If it still not works, Please report in [issues](https://github.com/oureveryday/Steam-auto-crack/issues).
+> * A2: Please Try Download [.NET 6.0 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/6.0/runtime) and Install it. If it still not works, Please report in [issues](https://github.com/oureveryday/Steam-auto-crack/issues).
