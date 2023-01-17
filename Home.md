@@ -2,7 +2,7 @@ Welcome to the Steam Auto crack wiki!
 
 # Introduction   
 Steam Auto Crack is a tool to automatically crack Steam games.  
-Written with C#,Support .Net 6.0
+Written with C#, Support .Net 6.0
 
 # Features  
 - Fully automatic crack Steam DRM Only Game.
