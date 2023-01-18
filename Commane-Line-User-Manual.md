@@ -1,5 +1,7 @@
 # Commane Line User Manual
 
+* Binary is in `SteamAutoCrack.CLI/bin/Release`
+
 ## Usage
 
 `SteamAutoCrack.CLI [command] [options]`
