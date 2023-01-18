@@ -15,5 +15,7 @@ Written with C#, Support .Net 6.0
 
 # Manuals  
 - [Quick start](https://github.com/oureveryday/Steam-auto-crack/wiki/Quick-Start)
-- [Detailed manual](https://github.com/oureveryday/Steam-auto-crack/wiki/User-Manual)
+- [User manual](https://github.com/oureveryday/Steam-auto-crack/wiki/User-Manual)
+- [Commane Line User Manual](https://github.com/oureveryday/Steam-auto-crack/wiki/Commane-Line-User-Manual)
+- [Json Configuration](https://github.com/oureveryday/Steam-auto-crack/wiki/Json-Configuration)
 - [FAQ](https://github.com/oureveryday/Steam-auto-crack/wiki/FAQ)
