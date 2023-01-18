@@ -1,4 +1,4 @@
-# Full Manual
+# GUI User Manual
 
 ## Main Options
 
