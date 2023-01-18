@@ -142,7 +142,7 @@
 
 * Automacally Generate steam_interfaces.txt if the original steam_api(64).dll older than may 2016 (Determined with Digital Signature Timestamp).
 
-## Force Generate for each steam_api(64).dll
+### Force Generate for each steam_api(64).dll
 
 * Generate steam_interfaces.txt steam_api(64).dll .
 
