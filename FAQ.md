@@ -1,13 +1,13 @@
 # General FAQ 
  
-> * Q1: How to use this tool to crack a game?
-> * A1: You need clean Steam game files and Internet (optional) to crack. 
+> * Q1: How to use this tool to crack a game/app?
+> * A1: You need clean Steam game/app files and Internet (optional) to crack. 
 
 > * Q2: What kind of DRM it can crack?
-> * A2: This tool only works with games have normal Steam API check and SteamStub DRM only. The tool **won't work** on other DRM like Denuvo,VMProtect etc.
+> * A2: This tool only works with games/apps have normal Steam API check and SteamStub DRM only. The tool **won't work** on other DRM like Denuvo, VMProtect etc.
 
-> * Q3: This tool works for what game?
-> * A3: This tool works with games that isn't online only. The game should have normal Steam API check and SteamStub DRM only. The tool works up to 95% of Steam offline games.
+> * Q3: This tool works for what game/app?
+> * A3: This tool works with games/apps that isn't online only. The game should have normal Steam API check and SteamStub DRM only. The tool works up to 95% of Steam offline games.
 
 > * Q4: If this tool works for online game?
 > * A4: This tool works with only few online games. Most of them it won't work.
