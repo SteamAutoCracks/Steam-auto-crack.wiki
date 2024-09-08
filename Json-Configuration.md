@@ -20,13 +20,9 @@
     "ListenPort": "47584",
     "CustomIP": "127.0.0.1",
     "UseCustomIP": false,
-    "LanguageForce": true,
-    "SteamIDForce": true,
-    "AccountNameForce": true,
-    "ListenPortForce": true,
     "DisableNetworking": false,
     "Offline": false,
-    "DisableOverlay": false
+    "EnableOverlay": false
   },
   "SteamStubUnpackerConfigs": {
     "KeepBind": true,
@@ -95,13 +91,9 @@ AccountName | String   | `Account Name`
 ListenPort       | String   | `Listen Port`
 CustomIP     | String   | `Custom Broadcast IP`
 UseCustomIP| Boolean| Enable `Custom Broadcast IP`
-LanguageForce|Boolean| `Force` `Language`
-SteamIDForce|Boolean| `Force` `Steam ID`
-AccountNameForce|Boolean| `Force` `Account Name`
-ListenPortForce|Boolean| `Force` `ListenPort`
 DisableNetworking|Boolean| `Disable Networking`
 Offline|Boolean| `Offline mode`
-DisableOverlay|Boolean| `Disable Overlay`
+EnableOverlay|Boolean| `Enable Overlay`
 
 ### SteamStubUnpackerConfigs
 
