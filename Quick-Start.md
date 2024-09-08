@@ -1,5 +1,5 @@
 # Download
-You can download from Github [releases](https://github.com/oureveryday/Steam-auto-crack/releases) or clone the [Code](https://github.com/oureveryday/Steam-auto-crack/archive/refs/heads/master.zip) and run `bin\Release\SteamAutoCrack.zip`.
+You can download from Github [releases](https://github.com/oureveryday/Steam-auto-crack/releases).
 
 # Crack
 1. Run Steam Auto Crack. (If it won't run see [Troubleshoot:Q2](https://github.com/oureveryday/Steam-auto-crack/wiki/FAQ#troubleshoot))
