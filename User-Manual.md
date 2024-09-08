@@ -66,10 +66,6 @@
 * Set your emulator steam id
 * If your saves for a game are locked to a specific steam id you need to change this value.
 
-### Force
-
-* Overwrite Goldberg emulator config in your Appdata folder.
-
 ### Disable Networking
 
 * Disable all the networking functionality of the Steam emulator.
@@ -79,9 +75,9 @@
 * Enable Steam emulator Offline mode.
 * Some games that connect to online servers might only work if the Steam emulator behaves like steam is in offline mode.
 
-### Disable Overlay
+### Enable Overlay
 
-* Disable the Steam emulator overlay.
+* Enable the Steam emulator overlay.
 * This is for games that depend on the steam overlay to let people join multiplayer games.
 * Use SHIFT-TAB to open the overlay.
 
