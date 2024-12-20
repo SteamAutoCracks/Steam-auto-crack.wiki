@@ -29,7 +29,9 @@
     "KeepStub": false,
     "Realign": false,
     "ReCalcChecksum": false,
-    "UseExperimentalFeatures": false
+    "UseExperimentalFeatures": false,
+    "SteamAPICheckBypassMode": 0,
+    "SteamAPICheckBypassNthTime": 1
   },
   "EMUGameInfoConfigs": {
     "GameInfoAPI": 0,
