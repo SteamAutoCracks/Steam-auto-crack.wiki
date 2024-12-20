@@ -119,6 +119,15 @@
 
 * Recalculate Executable Checksum.
 
+### SteamAPICheckBypass Mode
+
+* Use [SteamAPICheckBypass](https://github.com/oureveryday/Steam-API-Check-Bypass) to bypass steam_api(64).dll and exe integrity check.
+* Disabled: Disable Apply SteamAPICheckBypass.
+* Enable All Time: Intercept All steam_api(64).dll read request and all game exe read request.
+* Enable Only Nth Time: Intercept steam_api(64).dll read request only on Nth time and all game exe read request.
+* Enable Only Not Nth Time: Intercept steam_api(64).dll read request only not on Nth time and all game exe read request.
+* `Enable Only Nth Time` and `Enable Only Not Nth Time` is useful for game that load steam_api(64).dll dynamically after check it's integrity.
+
 ***
 
 ## 4. Apply Goldberg Steam Emulator
