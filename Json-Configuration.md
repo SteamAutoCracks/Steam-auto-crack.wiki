@@ -106,6 +106,9 @@ KeepStub|Boolean| `Keep DOS Stub Data`
 Realign|Boolean| `Realign Sections`
 ReCalcChecksum|Boolean| `Recalculate File Checksum`
 UseExperimentalFeatures|Boolean| `Use Experimental Features`
+SteamAPICheckBypassMode|Number(Enum)| `SteamAPICheckBypass Mode` 0-3 in following order: `"Disabled,Enable All Time,Enable Only Nth Time,Enable Only Not Nth Time"`
+SteamAPICheckBypassNthTime|Int64| The Nth Time when use `Enable Only Nth Time` and `Enable Only Not Nth Time` mode.
+
 
 ### EMUGameInfoConfigs
 
