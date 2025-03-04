@@ -6,7 +6,7 @@ You can download from Github [releases](https://github.com/oureveryday/Steam-aut
 2. Keep Option 1-4 Checked. (Checked by Default)
 3. Choose `Path` with `...`, or Drag & Drop to the textbox.
 4. Click `Start Crack` then Find Steam App ID Using `App ID Finder`.
-5. Wait for crack complete. (The log will be displayed in `Log` Window in)
+5. Wait for crack complete. (The log will be displayed in `Log` Window)
 
 # Extra Notes
 1. You must have Steam game clean files to crack.
