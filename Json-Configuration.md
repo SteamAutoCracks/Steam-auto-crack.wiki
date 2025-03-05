@@ -31,7 +31,8 @@
     "ReCalcChecksum": false,
     "UseExperimentalFeatures": false,
     "SteamAPICheckBypassMode": 0,
-    "SteamAPICheckBypassNthTime": 1
+    "SteamAPICheckBypassDLL": 0,
+    "SteamAPICheckBypassNthTime": [1]
   },
   "EMUGameInfoConfigs": {
     "GameInfoAPI": 0,
@@ -107,7 +108,8 @@ Realign|Boolean| `Realign Sections`
 ReCalcChecksum|Boolean| `Recalculate File Checksum`
 UseExperimentalFeatures|Boolean| `Use Experimental Features`
 SteamAPICheckBypassMode|Number(Enum)| `SteamAPICheckBypass Mode` 0-3 in following order: `"Disabled,Enable All Time,Enable Only Nth Time,Enable Only Not Nth Time"`
-SteamAPICheckBypassNthTime|Int64| The Nth Time when use `Enable Only Nth Time` and `Enable Only Not Nth Time` mode.
+SteamAPICheckBypassDLL|Number(Enum)| `SteamAPICheckBypass DLL` 0-2 in following order: `"winmm.dll,version.dll,winhttp.dll"`
+SteamAPICheckBypassNthTime|Int64| The List of Nth Time when use `Enable Only Nth Time` and `Enable Only Not Nth Time` mode.
 
 
 ### EMUGameInfoConfigs
