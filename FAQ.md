@@ -1,11 +1,3 @@
----
-layout: default
-title: SteamAutoCrack FAQ
-description: Frequently Asked Questions
----
-
-<a href="/docs/" class="btn btn-primary">Back to docs index</a>
-
 # General FAQ  
 
 > * **Q1: How do I use this tool to crack a game/app?**  
